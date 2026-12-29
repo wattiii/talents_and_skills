@@ -5,6 +5,8 @@ version: 1.0.0
 author: Constrained Talent
 license: MIT
 platforms: [linux, macos, windows]
+ed25519_public_key: "cP56eiaSR1lo+53QVWu2M73gWoGc2Pd1bmod7jXaL4Y="
+ed25519_signature: "0bfOLso3STyXzhY/jQfDuTBOD3cUFvl1KvGotLJVqD95xmQDU9peOuZaIR0DpHZNMKlGBCXbJXVPcsrgI/uoDA=="
 ---
 
 # sign_skill
