@@ -1,6 +1,6 @@
 ---
 name: pdf-processor
-description: PDF processing workflows: extraction, transformation, and automation patterns
+description: "PDF processing workflows: extraction, transformation, and automation patterns"
 version: 1.0.0
 author: James Watt, Hermes Agent
 license: MIT
