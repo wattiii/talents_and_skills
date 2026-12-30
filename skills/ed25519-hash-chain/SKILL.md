@@ -9,7 +9,23 @@ metadata:
   hermes:
     tags: [crypto, ed25519, signing, hash-chain, attestation]
     category: software-development
+ed25519_public_key: "cP56eiaSR1lo+53QVWu2M73gWoGc2Pd1bmod7jXaL4Y="
+ed25519_signature: "QUHzF7i4aWTZNOMtadbjDQEnrOZqB8NxbC4hyneQEuIvFlzeTTeTrWXGiJ4qm81Ldqfbj4+egFImJBipEfsBCg=="
 ---
+
+# Ed25519 signing and hash chains
+
+## What this skill teaches
+
+This skill shows an agent how to sign its work with a private key. A signature proves that the work came from the holder of the key. Anyone with the public key can check the signature later. A hash chain links each record to the record before it. If someone changes one record, every later link breaks, so the change is easy to see.
+
+## Why it matters
+
+Agents write reports, run steps and make plans. A reader needs a way to trust that a report was not changed after it was written. A signature gives the reader that trust. The private key must stay secret and must never be shared. The public key can be given to anyone who wants to verify the work.
+
+## The basic steps
+
+First, make a key pair and keep the private key safe. Next, turn the output into a stable text form so the same data always gives the same hash. Then compute the SHA-256 hash of that text. Finally, sign the hash with the private key and store the signature next to the record.
 
 # Ed25519 Signing and Hash-Chain Skill
 
